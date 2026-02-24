@@ -1,0 +1,26 @@
+[
+    {
+        "username": "alice",
+        "password": "$2y$10$SomeHashedPasswordHere"
+    },
+    {
+        "username": "bob",
+        "password": "$2y$10$AnotherHashedPasswordHere"
+    },
+    {
+        "username": "serj",
+        "password": "$2y$10$9pRyTp.Bi7zokhpYtJTV3udzNRGTPSrZ0fCRp4TxnWyaKVwYgv0oi"
+    },
+    {
+        "username": "qqq",
+        "password": "$2y$10$w19xgR34TVcXcUPmVpdhI.6Fno6eE7IPqXuD2JXfXnlgDHrRBK122"
+    },
+    {
+        "username": "fafafa",
+        "password": "$2y$10$W5NgZPFXpaGYhhKML1VD2.oJRrG9iZxLCZFE0a\/uisz.QEVzxlyru"
+    },
+    {
+        "username": "fafafaa",
+        "password": "$2y$10$r2noTwZP2lG8b2310RzDTOH3JCTuvJmXY5GsxSjZ23eT.6WIzdPhO"
+    }
+]
